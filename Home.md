@@ -73,7 +73,7 @@ and much more...
 } 	
 
 
-/* Moblie devices (mobile, 0px to 768px) */
+/*![mobile](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn2.iconfinder.com%2Fdata%2Ficons%2Fpicons-essentials%2F71%2Fmobile-512.png&imgrefurl=https%3A%2F%2Fwww.iconfinder.com%2Ficons%2F97637%2Fcall_mobile_phone_icon&docid=aO8O_d2tyklw9M&tbnid=Xk58LJEbGsCouM%3A&vet=10ahUKEwiosMWYlrbYAhUIpY8KHR0pDrIQMwi8ASgBMAE..i&w=512&h=411&bih=662&biw=1366&q=mobile%20icon%20png&ved=0ahUKEwiosMWYlrbYAhUIpY8KHR0pDrIQMwi8ASgBMAE&iact=mrc&uact=8)Moblie devices (mobile, 0px to 768px) */
 
 
 @media only screen and (max-width: 767px) { 
