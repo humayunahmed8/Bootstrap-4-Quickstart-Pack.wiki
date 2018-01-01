@@ -1,4 +1,4 @@
-### Welcome to the Bootstrap-4-Quickstart-Pack wiki!
+# Bootstrap-4 Quick Start Pack:
 
 ### The speciality of this quickstart pack:
 ***
