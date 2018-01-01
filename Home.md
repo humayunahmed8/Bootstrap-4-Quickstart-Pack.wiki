@@ -55,9 +55,8 @@ and much more...
 ## Important Grid for Template Responsive:
 ***
 
-/*=======================================
- Large devices (desktops, 992px and up) 
-=========================================*/
+/* Large devices (desktops, 992px and up) */
+
 
 @media only screen and (min-width: 992px) and (max-width: 1200px) { 
 	 
@@ -65,9 +64,8 @@ and much more...
 }
 
 
-/* =========================================
-Medium devices (tablets, 768px and up) 
-============================================*/
+/* Medium devices (tablets, 768px and up) */
+
 
 @media only screen and (min-width: 768px) and (max-width: 991px) { 
 	
@@ -75,9 +73,8 @@ Medium devices (tablets, 768px and up)
 } 	
 
 
-/*=========================================
- Moblie devices (mobile, 0px to 768px) 
-===========================================*/
+/* Moblie devices (mobile, 0px to 768px) */
+
 
 @media only screen and (max-width: 767px) { 
 	
@@ -85,9 +82,7 @@ Medium devices (tablets, 768px and up)
 }
 
 
-/*=========================================
- Wide Mobile Layout: (480px to 767px) 
-===========================================*/
+/* Wide Mobile Layout: (480px to 767px) */
 
 @media only screen and (min-width: 480px) and (max-width: 767px) { 
 
