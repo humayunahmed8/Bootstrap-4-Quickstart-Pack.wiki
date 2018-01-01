@@ -55,7 +55,7 @@ and much more...
 ## Important Grid for Template Responsive:
 ***
 
-/* Large devices (desktops, 992px and up) */
+_**/* Large devices (desktops, 992px and up) */**_
 
 
 @media only screen and (min-width: 992px) and (max-width: 1200px) { 
@@ -64,7 +64,7 @@ and much more...
 }
 
 
-/* Medium devices (tablets, 768px and up) */
+_**/* Medium devices (tablets, 768px and up) */**_
 
 
 @media only screen and (min-width: 768px) and (max-width: 991px) { 
@@ -73,7 +73,7 @@ and much more...
 } 	
 
 
-/*![mobile](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn2.iconfinder.com%2Fdata%2Ficons%2Fpicons-essentials%2F71%2Fmobile-512.png&imgrefurl=https%3A%2F%2Fwww.iconfinder.com%2Ficons%2F97637%2Fcall_mobile_phone_icon&docid=aO8O_d2tyklw9M&tbnid=Xk58LJEbGsCouM%3A&vet=10ahUKEwiosMWYlrbYAhUIpY8KHR0pDrIQMwi8ASgBMAE..i&w=512&h=411&bih=662&biw=1366&q=mobile%20icon%20png&ved=0ahUKEwiosMWYlrbYAhUIpY8KHR0pDrIQMwi8ASgBMAE&iact=mrc&uact=8)Moblie devices (mobile, 0px to 768px) */
+_**/* Moblie devices (mobile, 0px to 768px) */**_
 
 
 @media only screen and (max-width: 767px) { 
@@ -82,7 +82,7 @@ and much more...
 }
 
 
-/* Wide Mobile Layout: (480px to 767px) */
+_**/* Wide Mobile Layout: (480px to 767px) */**_
 
 @media only screen and (min-width: 480px) and (max-width: 767px) { 
 
@@ -90,7 +90,7 @@ and much more...
 } 
 
 
-## Important Note for User:
+**## Important Note for User:**
 ***
 
 Anyone can use and customize it.
