@@ -13,7 +13,7 @@
 
 and much more...
 
-### Important link:
+### Important CDN:
 ***
 
 
@@ -51,6 +51,10 @@ and much more...
 ### 8. Call Custom JS
 
 `<script src="assets/js/main.js"></script>`
+
+### 9. Font-Awesome
+
+`https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css`
 
 ## Important Grid for Template Responsive:
 ***
